@@ -1,5 +1,5 @@
 **Home** 🏠 
-* -[x] [Our home page](Home-Page)
+* [Our home page](Home-Page)
 
 **Usage** 🔧 
 * [installation guide](Inst-Guide)
