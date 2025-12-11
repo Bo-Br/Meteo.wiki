@@ -13,7 +13,7 @@
 
 ### - **Abstract API**! 📍 
 
-> We can get the location of **any IP** with a world-class API serving city, region, country and lat/long data (And then use it in our previous one)
+> We can get the location of **any IP** with a world-class API serving city, region, country and lat/long data (And then use it in our previous one so I mean *Meteoprog*) 
 
 [Abstract API official site](https://www.abstractapi.com/a/ip-geolocation-api?utm_source=google&utm_medium=cpc&utm_campaign=ip_georow&utm_term=geolocation%20api&gad_source=1&gad_campaignid=21782131575&gclid=Cj0KCQiA9OnJBhD-ARIsAPV51xO0uejh9R5GZqpd2PmCrXiGy1uPyreV11ZoWzO6jJz5G2cqJLqO_RIaAnKHEALw_wcB)
 
