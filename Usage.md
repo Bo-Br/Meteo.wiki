@@ -4,13 +4,13 @@
 
 ### So, our application is actually easy to use, it has: 
 
--[x] geolocation 🏷️ 
+ -[x] geolocation 🏷️ 
 
--[x] weather stats 🌦️ 
+ -[x] weather stats 🌦️ 
 
--[x] included notification system 🔔 
+ -[x] included notification system 🔔 
 
--[x] comprehensive UI 📱 
+ -[x] comprehensive UI 📱 
 
 -[ ] and more to come! (we are opened to your suggestions at <workemail@mail.com> 📭)
 
