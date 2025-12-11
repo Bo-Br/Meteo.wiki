@@ -7,5 +7,5 @@
 * -[x] [how to use it?](Usage)
 
 **API** 🌐 
-* [our API](api-page)
-* -[] [In Developpement](Dev)
+* -[ ] [our API](api-page)
+* -[ ] [In Developpement](Dev)
