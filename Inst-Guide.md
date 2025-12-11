@@ -2,6 +2,8 @@
 
 It is actually easy!
 
-### So, first, install this file 
+###
+1. Install this
+[*installation link*](https://instalationfile.com)
 
-[link](https://instalationfile.com)
+2. Launch the **.exe** file
