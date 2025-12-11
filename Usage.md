@@ -39,6 +39,8 @@ python --version
     - just run this script
               
         ```python
+        weather.geo = True
+        weather.notif = True
         weatherapp()
         ```
 
@@ -52,3 +54,4 @@ python --version
         ```python
         weatherappV2()
         ```
+- ***Sit down, relax, and enjoy!***
