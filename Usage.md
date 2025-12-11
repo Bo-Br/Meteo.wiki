@@ -42,4 +42,13 @@ python --version
         weatherapp()
         ```
 
-- ***enjoy!***
+    - ***enjoy!***
+
+
+- if it gives you the 3.12 version:
+    
+    - run this one
+
+        ```python
+        weatherappV2()
+        ```
