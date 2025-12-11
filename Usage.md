@@ -4,15 +4,15 @@
 
 ### So, our application is actually easy to use, it has: 
 
-- geolocation 🏷️ 
+-  -[x] geolocation 🏷️ 
 
-- weather stats 🌦️ 
+-  -[x] weather stats 🌦️ 
 
-- included notification system 🔔 
+-  -[x] included notification system 🔔 
 
-- comprehensive UI 📱 
+-  -[x] comprehensive UI 📱 
 
-- and more to come! (we are opened to your suggestions at <workemail@mail.com> 📭)
+-  -[ ] and more to come! (we are opened to your suggestions at <workemail@mail.com> 📭)
 
 ![image of the weather app](https://img.freepik.com/vecteurs-premium/ecran-qui-dit-soleil-nuages-dans-ciel_248627-3736.jpg)
 ***
