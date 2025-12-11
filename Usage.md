@@ -27,9 +27,9 @@ You will need to :
 
 - And you are ready to go! 
 
-## If you are on your PC: 
+## If you are on your PC 🖥️: 
 
-- install python 
+- install python 👇 
 
 ```powershell
 install python
