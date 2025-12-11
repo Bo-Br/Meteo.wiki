@@ -1,8 +1,6 @@
 # How to use it? 
 
-##  General
-
-## ❗Important, if you had never installed it please check [installation guide](Inst-Guide)
+## ⚠️ Important, if you had never installed it please check [installation guide](Inst-Guide)
 
 ### So, our application is actually easy to use, it has: 
 
