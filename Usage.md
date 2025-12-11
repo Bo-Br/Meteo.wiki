@@ -1,4 +1,7 @@
 # How to use it? 
+
+##  General
+
 ### So, our application is actually easy to use, it has: 
 
 - geolocation
@@ -9,8 +12,34 @@
 
 ![image of the weather app](https://img.freepik.com/vecteurs-premium/ecran-qui-dit-soleil-nuages-dans-ciel_248627-3736.jpg)
 
+## If you are on your phone: 
+
 You will need to : 
 
 - Enable geolocation in your system preferences
 - Allow your notifications
 - And you are ready to go! 
+
+## If you are on your PC: 
+
+- install python 
+
+```powershell
+install python
+```
+
+- check your version
+
+```powershell
+python --version
+```
+
+- if it gives you the 3.11 version: 
+
+    - just run this script
+              
+        ```python
+        weatherapp()
+        ```
+
+- ***enjoy!***
