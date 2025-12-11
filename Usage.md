@@ -17,7 +17,9 @@
 You will need to : 
 
 - Enable geolocation in your system preferences
+
 - Allow your notifications
+
 - And you are ready to go! 
 
 ## If you are on your PC: 
