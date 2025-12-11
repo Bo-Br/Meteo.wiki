@@ -1,10 +1,10 @@
-**Home**
+**Home** 🏠 
 * [Our home page](Home-Page)
 
-**Usage**
+**Usage** 🔧 
 * [installation guide](Inst-Guide)
 
 * [how to use it?](Usage)
 
-**API**
+**API** 🌐 
 * [our API](api-page)
